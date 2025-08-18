@@ -1,6 +1,6 @@
-#include "IScene.h"
+ï»¿#include "IScene.h"
 
-// ƒ^ƒCƒgƒ‹‚Å‰Šú‰»
+// ã‚¿ã‚¤ãƒˆãƒ«ã§åˆæœŸåŒ–
 int IScene::sceneNo = TITLE;
 
 IScene::~IScene() {}

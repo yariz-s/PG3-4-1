@@ -1,9 +1,9 @@
-#pragma once
+ï»¿#pragma once
 
-// ƒV[ƒ“–¼
+// ã‚·ãƒ¼ãƒ³å
 enum SCENE { TITLE, STAGE, CLEAR };
 
-//ƒCƒ“ƒ^[ƒtƒF[ƒXƒNƒ‰ƒX
+//ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹ã‚¯ãƒ©ã‚¹
 class IScene {
 
 protected:
