@@ -29,7 +29,7 @@
     <ClCompile Include="ClearScene.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="lScene.cpp">
+    <ClCompile Include="IScene.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
     <ClCompile Include="TitleScene.cpp">
@@ -121,7 +121,7 @@
     <ClInclude Include="GameManager.h" />
     <ClInclude Include="StageScene.h" />
     <ClInclude Include="ClearScene.h" />
-    <ClInclude Include="lScene.h" />
+    <ClInclude Include="IScene.h" />
     <ClInclude Include="TitleScene.h" />
   </ItemGroup>
 </Project>

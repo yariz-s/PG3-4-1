@@ -5,7 +5,7 @@ void TitleScene::Initialize() {}
 
 void TitleScene::Update(char* keys, char* preKeys) {
     if (preKeys[DIK_SPACE] == 0 && keys[DIK_SPACE] != 0) {
-        SetSceneNo(STAGE);
+        sceneNo =(STAGE);
     }
 }
 
